@@ -4,7 +4,7 @@
 # distroless images are signed by cosign and can be verified using:
 # $ cosign verify $IMAGE_NAME --certificate-oidc-issuer https://accounts.google.com --certificate-identity keyless@distroless.iam.gserviceaccount.com
 ARG BASE_IMAGE=gcr.io/distroless/static:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
-ARG GOLANG_IMAGE=docker.io/library/golang:1.26.11@sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62
+ARG GOLANG_IMAGE=docker.io/library/golang:1.26.12@sha256:5f240956f965ebed294243ca174e775f8357e25d3a7bce8923d69c0909b08f7f
 ARG CILIUM_BUILDER_IMAGE=quay.io/cilium/cilium-builder:a847d1e6a027e809288d02527bbb809d194c7bdd@sha256:08ddbfcfc3d4a717e3a8d290640efc0fe32ae82a1f884eab00185931e06bd701
 
 # BUILDPLATFORM is an automatic platform ARG enabled by Docker BuildKit.
